@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" width="360" height="96" role="img" aria-label="Modella Medical Center Logo">
+  <defs>
+    <linearGradient id="mmcTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E9AA7"/>
+      <stop offset="100%" stop-color="#0B6E7A"/>
+    </linearGradient>
+    <linearGradient id="mmcCoral" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA6A6A"/>
+      <stop offset="100%" stop-color="#D14343"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Emblem Ring (modernized scalloped seal heritage) -->
+  <circle cx="48" cy="48" r="42" fill="#FFFFFF" stroke="url(#mmcCoral)" stroke-width="3.5"/>
+  <circle cx="48" cy="48" r="36" fill="#F0FDFA" stroke="#0B2545" stroke-width="1.5" stroke-dasharray="3 2.5"/>
+
+  <!-- Shield / Medical Cross + Family Heart Motif -->
+  <path d="M48 20 C48 20 68 25 68 43 C68 58 56 69 48 74 C40 69 28 58 28 43 C28 25 48 20 48 20 Z" fill="url(#mmcTeal)" opacity="0.14"/>
+  <!-- Sleek Medical Cross -->
+  <rect x="43.5" y="26" width="9" height="32" rx="3" fill="url(#mmcCoral)"/>
+  <rect x="32" y="37.5" width="32" height="9" rx="3" fill="url(#mmcCoral)"/>
+  <!-- Vital Pulse Line across Cross -->
+  <path d="M29 42 L38 42 L41.5 34 L46.5 50 L51 37 L54 42 L67 42" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- MMC Monogram Pill -->
+  <rect x="31" y="61" width="34" height="14" rx="7" fill="#0B2545"/>
+  <text x="48" y="71.2" text-anchor="middle" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1.4" fill="#FFFFFF">MMC</text>
+
+  <!-- Wordmark -->
+  <text x="104" y="39" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="0.8" fill="#0B2545">MODELLA</text>
+  <text x="104" y="59" font-family="'Plus Jakarta Sans', Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="2.4" fill="#0E9AA7">MEDICAL CENTER</text>
+  <text x="104" y="77" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="12.5" fill="#D14343">Your family hospital...</text>
+</svg>
